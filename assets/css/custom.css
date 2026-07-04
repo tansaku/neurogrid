@@ -1,0 +1,384 @@
+/* Neurogrid — site chrome (jekyll-theme-midnight + custom layout) */
+
+:root {
+  --bg-deep: #0e1218;
+  --bg-mid: #141c26;
+  --surface: rgba(255, 255, 255, 0.04);
+  --text: #e8eef4;
+  --text-muted: #8b9aab;
+  --accent: #3db8c9;
+  --accent-soft: #2a8f9c;
+  --accent-warm: #6eb5ff;
+  --border: rgba(61, 184, 201, 0.22);
+  --header-h: 3.25rem;
+  --content-max: 42rem;
+}
+
+.neurogrid-site {
+  font-family: "Source Sans 3", system-ui, sans-serif !important;
+  color: var(--text) !important;
+  background: var(--bg-deep) !important;
+  background-image:
+    radial-gradient(ellipse 110% 70% at 85% -15%, rgba(61, 184, 201, 0.1), transparent 55%),
+    radial-gradient(ellipse 60% 45% at 5% 35%, rgba(110, 181, 255, 0.07), transparent 45%),
+    linear-gradient(175deg, var(--bg-mid) 0%, var(--bg-deep) 50%, #0a0e13 100%) !important;
+  background-attachment: fixed !important;
+  min-height: 100vh;
+}
+
+.neurogrid-site h1,
+.neurogrid-site h2,
+.neurogrid-site h3 {
+  font-family: "Fraunces", Georgia, serif !important;
+  font-weight: 500 !important;
+  color: var(--text) !important;
+}
+
+.neurogrid-site a {
+  color: var(--accent) !important;
+  font-weight: 600 !important;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.neurogrid-site a:hover {
+  color: var(--accent-warm) !important;
+  border-bottom-color: rgba(110, 181, 255, 0.45);
+}
+
+.neurogrid-site .wrapper {
+  max-width: var(--content-max) !important;
+  padding: 0 1.35rem !important;
+}
+
+.neurogrid-site #header {
+  display: none !important;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  z-index: 999;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #0a1218 !important;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+  background: rgba(14, 18, 24, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.site-header-inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 1.35rem;
+  min-height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text) !important;
+  border: none !important;
+  margin-right: auto;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem 0.85rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  font-size: 0.88rem;
+  color: var(--text-muted) !important;
+  border: none !important;
+}
+
+.site-repo {
+  font-size: 0.75rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted) !important;
+  border: 1px solid var(--border) !important;
+  padding: 0.25rem 0.5rem !important;
+  border-radius: 3px;
+}
+
+.site-main {
+  margin: 0 !important;
+  padding: 2.25rem 0 3rem !important;
+}
+
+.site-main > h1,
+.site-main .page-title {
+  font-size: clamp(1.65rem, 4vw, 2.1rem) !important;
+  margin: 0 0 1.25rem !important;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-main h2 {
+  font-size: 1.25rem !important;
+  margin: 2rem 0 0.85rem !important;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-main h2:first-of-type {
+  margin-top: 0 !important;
+}
+
+.page-lede {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  margin: 0 0 1.25rem !important;
+  max-width: 36em;
+}
+
+.hero {
+  margin: 0 0 2.25rem;
+  padding: 0 0 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-title {
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  line-height: 1.1;
+  margin: 0 0 0.5rem !important;
+  background: linear-gradient(120deg, #f0f6fc 0%, var(--accent) 140%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@supports not (background-clip: text) {
+  .hero-title {
+    color: var(--text) !important;
+    -webkit-text-fill-color: unset;
+  }
+}
+
+.hero-tagline {
+  font-family: "Fraunces", Georgia, serif !important;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: #7ec8d4 !important;
+  margin: 0 0 0.75rem !important;
+}
+
+.hero-lede {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--text-muted) !important;
+  margin: 0 0 1.25rem !important;
+  max-width: 34em;
+}
+
+.hero-cta {
+  margin: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.home-pillars {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .home-pillars {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+}
+
+.pillar-card {
+  padding: 1.15rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.pillar-heading {
+  font-size: 1.1rem !important;
+  margin: 0 0 0.45rem !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.pillar-tagline {
+  font-size: 0.92rem;
+  color: var(--accent-warm) !important;
+  margin: 0 0 0.65rem !important;
+  font-weight: 600;
+}
+
+.pillar-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin: 0 0 1rem !important;
+}
+
+.pillar-cta {
+  margin: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.neurogrid-site a.btn {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.92rem;
+  font-weight: 600 !important;
+  color: #0a1218 !important;
+  background: var(--accent) !important;
+  border: 1px solid var(--accent) !important;
+  border-radius: 6px;
+  border-bottom: none !important;
+}
+
+.neurogrid-site a.btn:hover {
+  background: var(--accent-warm) !important;
+  border-color: var(--accent-warm) !important;
+  color: #0a1218 !important;
+}
+
+.neurogrid-site a.btn-secondary {
+  color: var(--text) !important;
+  background: transparent !important;
+  border-color: var(--border) !important;
+}
+
+.neurogrid-site a.btn-secondary:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+  background: rgba(61, 184, 201, 0.08) !important;
+}
+
+.cta-row {
+  margin: 1rem 0 1.5rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.feature-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 1.25rem !important;
+}
+
+.feature-list li {
+  margin: 0 0 0.85rem !important;
+  padding: 0.85rem 1rem;
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+
+.feature-list li strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+}
+
+.feature-list li span {
+  display: block;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.bullet-list {
+  margin: 0 0 1.25rem !important;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.listen-links {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 1.25rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.info-note,
+.placeholder-note {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  padding: 0.85rem 1rem;
+  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  margin: 0 0 1.25rem !important;
+}
+
+.placeholder-panel {
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  margin: 0 0 1.5rem;
+}
+
+.placeholder-panel code {
+  font-size: 0.88em;
+  color: var(--accent-warm) !important;
+}
+
+.calendly-embed {
+  margin: 0 0 1.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fff;
+  min-height: 700px;
+}
+
+.calendly-embed iframe {
+  display: block;
+}
+
+.back-link {
+  margin-top: 2rem !important;
+  font-size: 0.95rem;
+}
+
+.site-footer {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 1.5rem 1.35rem 2.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.site-footer p {
+  margin: 0 !important;
+}

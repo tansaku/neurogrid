@@ -1,0 +1,12 @@
+theme: jekyll-theme-midnight
+title: Neurogrid
+description: Online community for professional coders — round tables and Slack — plus the AI Leadership podcast.
+url: https://www.neurogrid.com
+contact_email: sam@neurogrid.com
+calendly_url: "https://calendly.com/sam-neurogrid/ai-leadership-podcast?embed=true"
+# Future recurring membership checkout (Stripe, Lemon Squeezy, etc.)
+membership_url: ""
+exclude:
+  - README.md
+  - docs/
+  - spec.md

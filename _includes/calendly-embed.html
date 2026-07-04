@@ -1,0 +1,16 @@
+{% if site.calendly_url != "" and site.calendly_url != nil %}
+<div class="calendly-embed">
+  <iframe
+    title="Schedule a podcast guest slot"
+    src="{{ site.calendly_url }}"
+    width="100%"
+    height="700"
+    frameborder="0"
+    loading="lazy"></iframe>
+</div>
+{% else %}
+<div class="placeholder-panel">
+  <p><strong>Calendly not configured.</strong> Add your scheduling URL to <code>_config.yml</code> as <code>calendly_url</code> (use the embed URL, e.g. <code>https://calendly.com/your-name/podcast-guest?embed=true</code>).</p>
+  <p class="cta-row"><a class="btn" href="mailto:{{ site.contact_email }}?subject=Podcast%20guest%20booking">Email to book instead</a></p>
+</div>
+{% endif %}

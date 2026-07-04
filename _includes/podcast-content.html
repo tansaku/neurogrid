@@ -1,0 +1,14 @@
+{% assign p = site.data.podcast %}
+<p class="page-lede">{{ p.description | strip }}</p>
+
+<h2>Listen</h2>
+{% include listen-links.html %}
+
+<h2>Be a guest</h2>
+<p>{{ p.guest.blurb | strip }}</p>
+<ul class="bullet-list">
+  {% for item in p.guest.expectations %}
+  <li>{{ item }}</li>
+  {% endfor %}
+</ul>
+<p class="cta-row"><a class="btn" href="{{ '/book-guest/' | relative_url }}">{{ p.guest.headline }} →</a></p>

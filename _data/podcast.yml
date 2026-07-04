@@ -1,0 +1,25 @@
+# Edit show details and listen URLs here; podcast.md and book-guest.md use this file.
+
+title: AI Leadership
+tagline: For anyone interested in AI — leaders, builders, and curious listeners.
+
+description: >
+  A podcast for anyone interested in Artificial Intelligence. Each episode, Sam Joseph
+  interviews people leading in AI on their origin story, practical hacks, leadership lessons,
+  how AI is changing their work, and what they see ahead. It grew out of Ian Ozsvald's
+  Rebel AI community — round tables where practitioners discuss real challenges in a safe space.
+
+listen:
+  spotify: "https://open.spotify.com/show/4O3iu1kBCx4er0jF5LC5Vk"
+  apple: "https://podcasts.apple.com/gb/podcast/ai-leadership/id1793831352"
+  rss: "https://anchor.fm/s/100a8af9c/podcast/rss"
+
+guest:
+  headline: Book as a guest
+  blurb: >
+    If you work in AI, data, or engineering and have a story worth sharing, pick a
+    recording slot below. We'll send a brief prep note before the session.
+  expectations:
+    - 45–60 minute remote recording (video optional, audio required)
+    - Conversational interview — origin story, leadership, AI hacks, and where things are heading
+    - Not a sales pitch; we'll share the episode link when it's live

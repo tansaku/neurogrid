@@ -1,0 +1,43 @@
+# Edit copy here; community.md and apply.md render from this file.
+
+title: Python & AI Leadership Community
+tagline: Online round tables and Slack for people who code professionally.
+
+intro: >
+  A community for anyone who codes professionally on a regular basis — ICs, tech leads,
+  and managers alike. We run online round tables on real topics: architecture, tooling,
+  AI in production, hiring, career moves — and keep the conversation going in Slack
+  between sessions. The community grew out of Ian Ozsvald's Rebel AI network; access
+  is vetted so the Slack space stays a safe forum for frank discussion.
+
+what_you_get:
+  - title: Online round tables
+    detail: Facilitated Zoom sessions on rotating topics; bring a problem or a point of view.
+  - title: Slack workspace
+    detail: Async discussion between round tables — invite only, not open self-join.
+  - title: Peer network
+    detail: Professional developers and engineering leaders working with Python, data, and AI.
+
+cadence: Round tables on a regular cadence (dates announced to members in Slack).
+
+join:
+  mode: application
+  # When ready: Typeform, Tally, Google Form, etc. — set URL and the site will link directly.
+  application_url: ""
+  cta_label: Apply to join
+  note: >
+    Membership is by application. Tell us about your background and why you'd like to join;
+    we review each request before sending a Slack invite. Paid recurring membership
+    is planned (see Membership).
+
+application:
+  headline: Apply to the community
+  intro: >
+    We vet every application so the Slack workspace stays practitioner-focused and
+    a safe space for honest conversation — the same spirit as the Rebel AI round tables.
+  fields_note: >
+    Please include: your name, email, what you work on (role, organisation, or independent),
+    LinkedIn or similar profile URL, and a short paragraph on why you want to join and
+    what you'd contribute to round-table discussions.
+  # Shown on /apply/ until application_url is set in join above.
+  pending_form: true

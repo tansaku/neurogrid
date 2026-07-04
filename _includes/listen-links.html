@@ -1,0 +1,15 @@
+{% assign listen = site.data.podcast.listen %}
+{% assign has_links = false %}
+{% if listen.spotify != "" or listen.apple != "" or listen.rss != "" %}
+  {% assign has_links = true %}
+{% endif %}
+
+{% if has_links %}
+<ul class="listen-links">
+  {% if listen.spotify != "" %}<li><a href="{{ listen.spotify }}">Spotify</a></li>{% endif %}
+  {% if listen.apple != "" %}<li><a href="{{ listen.apple }}">Apple Podcasts</a></li>{% endif %}
+  {% if listen.rss != "" %}<li><a href="{{ listen.rss }}">RSS feed</a></li>{% endif %}
+</ul>
+{% else %}
+<p class="placeholder-note">Listen links not configured yet — add Spotify, Apple, and RSS URLs in <code>_data/podcast.yml</code>.</p>
+{% endif %}

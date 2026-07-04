@@ -1,0 +1,22 @@
+{% assign community = site.data.community %}
+{% assign podcast = site.data.podcast %}
+<section class="home-pillars" aria-label="Community and podcast">
+  <article class="pillar-card">
+    <h2 class="pillar-heading">{{ community.title }}</h2>
+    <p class="pillar-tagline">{{ community.tagline }}</p>
+    <p class="pillar-text">{{ community.intro | strip }}</p>
+    <p class="pillar-cta">
+      <a class="btn" href="{{ '/apply/' | relative_url }}">Apply to join →</a>
+      <a class="btn btn-secondary" href="{{ '/community/' | relative_url }}">Learn more</a>
+    </p>
+  </article>
+  <article class="pillar-card">
+    <h2 class="pillar-heading">{{ podcast.title }}</h2>
+    <p class="pillar-tagline">{{ podcast.tagline }}</p>
+    <p class="pillar-text">{{ podcast.description | strip }}</p>
+    <p class="pillar-cta">
+      <a class="btn" href="{{ '/podcast/' | relative_url }}">Listen →</a>
+      <a class="btn btn-secondary" href="{{ '/book-guest/' | relative_url }}">Book as guest →</a>
+    </p>
+  </article>
+</section>

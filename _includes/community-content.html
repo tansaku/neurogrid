@@ -1,0 +1,33 @@
+{% assign c = site.data.community %}
+<p class="page-lede">{{ c.intro | strip }}</p>
+
+<h2>What you get</h2>
+<ul class="feature-list">
+  {% for item in c.what_you_get %}
+  <li>
+    <strong>{{ item.title }}</strong>
+    <span>{{ item.detail }}</span>
+  </li>
+  {% endfor %}
+</ul>
+
+{% if c.cadence %}
+<p class="info-note"><strong>Cadence:</strong> {{ c.cadence }}</p>
+{% endif %}
+
+<h2>Join</h2>
+<p>{{ c.join.note | strip }}</p>
+<p class="cta-row">
+  {% if c.join.mode == "application" %}
+    {% if c.join.application_url != "" %}
+    <a class="btn" href="{{ c.join.application_url }}">{{ c.join.cta_label }}</a>
+    {% else %}
+    <a class="btn" href="{{ '/apply/' | relative_url }}">{{ c.join.cta_label }}</a>
+    {% endif %}
+  {% elsif c.join.mode == "link" and c.join.invite_url != "" %}
+  <a class="btn" href="{{ c.join.invite_url }}">{{ c.join.cta_label }}</a>
+  {% else %}
+  <a class="btn" href="mailto:{{ site.contact_email }}?subject=Neurogrid%20community%20application">{{ c.join.cta_label }}</a>
+  {% endif %}
+  <a class="btn btn-secondary" href="{{ '/membership/' | relative_url }}">Membership (coming soon)</a>
+</p>
